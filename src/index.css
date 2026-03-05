@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Healthcare Design System - Professional Medical Theme */
+
+@layer base {
+  :root {
+    /* Core Colors - Modern Healthcare Theme */
+    --background: 0 0% 100%;
+    --foreground: 220 39% 11%;
+
+    /* Primary - Deep Teal Blue */
+    --primary: 188 75% 41%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 188 75% 96%;
+    --primary-dark: 188 75% 32%;
+    --primary-glow: 188 95% 65%;
+
+    /* Secondary - Soft Mint Green */
+    --secondary: 155 55% 52%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 155 55% 95%;
+    --secondary-dark: 155 55% 35%;
+    
+    /* Accent - Coral Pink */
+    --accent: 14 85% 72%;
+    --accent-foreground: 220 39% 11%;
+    --accent-light: 14 85% 95%;
+    --accent-dark: 14 85% 62%;
+
+    /* Card & Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 220 39% 11%;
+    --card-hover: 188 75% 98%;
+    --card-border: 188 20% 94%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 39% 11%;
+
+    /* Muted */
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215 20% 65%;
+
+    /* Status Colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 220 39% 11%;
+    --error: 0 72% 50%;
+    --error-foreground: 0 0% 100%;
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+
+    /* Destructive */
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & Inputs */
+    --border: 188 30% 90%;
+    --input: 188 30% 95%;
+    --ring: 188 75% 41%;
+
+    /* Radius */
+    --radius: 1rem;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(188 75% 41%), hsl(155 55% 52%));
+    --gradient-healthcare: linear-gradient(135deg, hsl(188 75% 96%), hsl(155 55% 95%));
+    --gradient-emergency: linear-gradient(135deg, hsl(0 72% 50%), hsl(14 85% 72%));
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%), hsl(155 55% 52%));
+    --gradient-hero: linear-gradient(135deg, hsl(188 75% 41% / 0.95), hsl(155 55% 52% / 0.9));
+    --gradient-card-hover: linear-gradient(135deg, hsl(188 75% 98%), hsl(155 55% 98%));
+    --gradient-accent: linear-gradient(135deg, hsl(14 85% 72%), hsl(14 85% 82%));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px 0 hsl(188 75% 41% / 0.1), 0 1px 2px -1px hsl(188 75% 41% / 0.1);
+    --shadow-md: 0 4px 6px -1px hsl(188 75% 41% / 0.15), 0 2px 4px -2px hsl(188 75% 41% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(188 75% 41% / 0.15), 0 4px 6px -4px hsl(188 75% 41% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(188 75% 41% / 0.15), 0 8px 10px -6px hsl(188 75% 41% / 0.1);
+    --shadow-card: 0 4px 12px -4px hsl(188 75% 41% / 0.12);
+    --shadow-glow: 0 0 25px hsl(188 75% 41% / 0.35);
+    --shadow-button: 0 2px 8px -2px hsl(188 75% 41% / 0.25);
+    --shadow-float: 0 10px 40px -15px hsl(188 75% 41% / 0.3);
+
+    /* Animations */
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Sidebar */
+    --sidebar-background: 188 75% 98%;
+    --sidebar-foreground: 220 39% 11%;
+    --sidebar-primary: 188 75% 41%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 188 75% 95%;
+    --sidebar-accent-foreground: 188 75% 35%;
+    --sidebar-border: 188 30% 90%;
+    --sidebar-ring: 188 75% 41%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --primary: 205 85% 55%;
+    --primary-foreground: 222 47% 11%;
+    --primary-light: 205 85% 25%;
+    --primary-dark: 205 85% 65%;
+
+    --secondary: 165 60% 55%;
+    --secondary-foreground: 222 47% 11%;
+    --secondary-light: 165 60% 25%;
+
+    --accent: 185 70% 55%;
+    --accent-foreground: 222 47% 11%;
+    --accent-light: 185 70% 25%;
+
+    --card: 222 47% 15%;
+    --card-foreground: 210 40% 98%;
+    --card-hover: 222 47% 18%;
+
+    --popover: 222 47% 15%;
+    --popover-foreground: 210 40% 98%;
+
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --success: 142 76% 46%;
+    --warning: 38 92% 60%;
+    --error: 0 84% 60%;
+    --info: 199 89% 58%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 32% 25%;
+    --input: 217 32% 25%;
+    --ring: 205 85% 55%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(205 85% 55%), hsl(185 70% 55%));
+    --gradient-healthcare: linear-gradient(180deg, hsl(222 47% 15%), hsl(222 47% 18%));
+
+    --sidebar-background: 222 47% 13%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 205 85% 55%;
+    --sidebar-primary-foreground: 222 47% 11%;
+    --sidebar-accent: 222 47% 18%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217 32% 25%;
+    --sidebar-ring: 205 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
